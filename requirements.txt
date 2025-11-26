@@ -1,0 +1,9 @@
+flask==2.3.3
+flask-socketio==5.3.6
+flask-cors==4.0.0
+python-socketio==5.10.0
+eventlet==0.33.3
+pandas==2.0.3
+openpyxl==3.1.2
+requests==2.31.0
+edge-tts==6.1.5

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.venv/
+.env.local
+.DS_Store
+*.db
+*.sqlite3
+cache.pkl
+temp_tts/
+test_output/
+*.log
